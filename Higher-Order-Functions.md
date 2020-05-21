@@ -58,6 +58,16 @@ When we use a construct such as
 ``` 
 we have used wrapping to create a multi-valued tuple while also applying a mapping. This is a common technique to save derived results to create constructs that have the benefits of avoiding recalculation without the liability of complex state-changing objects.
 
+
+#Features not available in generator expressions:
+* A `with` context to work with external resources.
+* A `while` statement to iterate somewhat more flexibly than a `for` statement.
+* A `break` or `return` statement to implement a search that terminates a loop early.
+* The `try-except` construct to handle exceptions.
+* An internal function definition.
+* A really complex `if-elif` sequence
+* Statement level features such as `for-else`, `while-else`, `try-else`, and `try-else-finally`.
+
 ## Additional learning: Python Gotchas
 1. Default Parameters: Python's default arguments are evaluated *once* when the function is defined, not each time the function is called(like in C++). This means that if you use a mutable default argument and mutate it, you will have mutated the object for all the future calls to the function as well.
 2. Python's closures are late binding. This means that the values of variables used in closures are looked up at the time the inner function is called.

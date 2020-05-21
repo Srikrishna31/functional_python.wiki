@@ -34,3 +34,8 @@ def myfilter(f, C):
             yield x
 myfilter(f, C)
 ```
+
+## Additional learning: Python Gotchas
+1. Default Parameters: Python's default arguments are evaluated *once* when the function is defined, not each time the function is called(like in C++). This means that if you use a mutable default argument and mutate it, you will have mutated the object for all the future calls to the function as well.
+2. Python's closures are late binding. This means that the values of variables used in closures are looked up at the time the inner function is called.
+From here: https://docs.python-guide.org/writing/gotchas/

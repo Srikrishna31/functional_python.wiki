@@ -59,7 +59,7 @@ When we use a construct such as
 we have used wrapping to create a multi-valued tuple while also applying a mapping. This is a common technique to save derived results to create constructs that have the benefits of avoiding recalculation without the liability of complex state-changing objects.
 
 
-#Features not available in generator expressions:
+# Features not available in generator expressions:
 * A `with` context to work with external resources.
 * A `while` statement to iterate somewhat more flexibly than a `for` statement.
 * A `break` or `return` statement to implement a search that terminates a loop early.

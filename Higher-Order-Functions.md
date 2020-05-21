@@ -44,6 +44,12 @@ The built-in `iter()` function creates an iterator over an object of one of the 
 Normally, the for expression automatically creates iterator objects, but we need to explicitly create an iter object when we want to separate head from the tail of a collection. Another use is to consume values returned by a Callable object, until a sentinel value is found.
 This must be used carefully: if the sentinel value is not found, it can continue reading values forever.
 
+# Unwrapping data while mapping
+When we use a construct such as ```python (f(x) for x,y in C)```, we use multiple assignments in the `for` statement to unwrap a multi-valued tuple and then apply a function. The whole expression is a mapping. This is a common Python optimization to change the structure and apply a function.
+
+# Wrapping data while mapping
+When we use a construct such as ```python ((f(x), x) for x, y in C)```, we have used wrapping to create a multi-valued tuple while also applying a mapping. This is a common technique to save derived results to create constructs that have the benefits of avoiding recalculation without the liability of complex state-changing objects.
+
 ## Additional learning: Python Gotchas
 1. Default Parameters: Python's default arguments are evaluated *once* when the function is defined, not each time the function is called(like in C++). This means that if you use a mutable default argument and mutate it, you will have mutated the object for all the future calls to the function as well.
 2. Python's closures are late binding. This means that the values of variables used in closures are looked up at the time the inner function is called.

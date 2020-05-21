@@ -1,4 +1,6 @@
 # Map
+The formal definition for the map() function states that it will process arguments with indefinite number of iterables. It will take items from each iterable to create a tuple of argument values for the given function.
+
 We have three, largely equivalent ways to express a mapping. Assume that we have some function, f(x), and some collection of objects, C. We can express mapping in the following ways:
 * The `map()` function: 
 ```python

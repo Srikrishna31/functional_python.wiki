@@ -15,7 +15,7 @@ map(f, C)
  def mymap(f, C):
       for x in C:
           yield f (x)
-  mymap(f, C)`
+  mymap(f, C)
 ```
 
 

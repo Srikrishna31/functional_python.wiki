@@ -48,7 +48,9 @@ This must be used carefully: if the sentinel value is not found, it can continue
 When we use a construct such as ```python (f(x) for x,y in C)```, we use multiple assignments in the `for` statement to unwrap a multi-valued tuple and then apply a function. The whole expression is a mapping. This is a common Python optimization to change the structure and apply a function.
 
 # Wrapping data while mapping
-When we use a construct such as ```python ((f(x), x) for x, y in C)```, we have used wrapping to create a multi-valued tuple while also applying a mapping. This is a common technique to save derived results to create constructs that have the benefits of avoiding recalculation without the liability of complex state-changing objects.
+When we use a construct such as ```python 
+((f(x), x) for x, y in C)
+```, we have used wrapping to create a multi-valued tuple while also applying a mapping. This is a common technique to save derived results to create constructs that have the benefits of avoiding recalculation without the liability of complex state-changing objects.
 
 ## Additional learning: Python Gotchas
 1. Default Parameters: Python's default arguments are evaluated *once* when the function is defined, not each time the function is called(like in C++). This means that if you use a mutable default argument and mutate it, you will have mutated the object for all the future calls to the function as well.

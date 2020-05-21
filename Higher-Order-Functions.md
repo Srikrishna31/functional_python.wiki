@@ -36,6 +36,10 @@ def myfilter(f, C):
             yield x
 myfilter(f, C)
 ```
+# `iter()` function with a sentinel value
+The built-in `iter()` function creates an iterator over an object of one of the collection classes. The list, dict and set classes all work with the `iter()` function to provide an iterator object for the items in the underlying collection.
+Normally, the for expression automatically creates iterator objects, but we need to explicitly create an iter object when we want to separate head from the tail of a collection. Another use is to consume values returned by a Callable object, until a sentinel value is found.
+This must be used carefully: if the sentinel value is not found, it can continue reading values forever.
 
 ## Additional learning: Python Gotchas
 1. Default Parameters: Python's default arguments are evaluated *once* when the function is defined, not each time the function is called(like in C++). This means that if you use a mutable default argument and mutate it, you will have mutated the object for all the future calls to the function as well.
